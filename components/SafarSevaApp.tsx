@@ -5,7 +5,7 @@ import {
   Train,
   Search, Users,
   Plus,Navigation,
-
+ FileText,
   ShoppingBag,
   MapPin,
   Calendar,
