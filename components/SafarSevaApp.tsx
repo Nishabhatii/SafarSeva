@@ -1,11 +1,33 @@
-'use client';
-import React, { useState, useEffect, useRef } from 'react';
+import { useState, useEffect, useRef } from 'react';
 import {
-  Train, Clock, Ticket, Utensils, Camera, CreditCard, MapPin, Calendar,
-  Search, CheckCircle2, AlertTriangle, ArrowRight, Users, ShieldAlert, Plus,
-  Minus, ShoppingBag, QrCode, Smartphone, Building2, Upload, X, Download,
-  Navigation, Sparkles, ChevronRight, Info, RefreshCw, FileText
-} from 'lucide-react';
+  ChevronRight,
+  Train,
+  Search, Users,
+  Plus,Navigation,
+
+  ShoppingBag,
+  MapPin,
+  Calendar,
+  Clock,
+  User,
+  Menu,
+  X,  ArrowRight,
+  ShieldAlert,
+  CheckCircle2,
+  Upload,
+  Camera,
+  Smartphone,
+  Building2,
+  RefreshCw,
+  QrCode,
+  Home,
+  Ticket,
+  
+  CreditCard,
+  Utensils,
+  CheckCircle,
+  AlertCircle
+} from "lucide-react";
 import { STATIONS, TRAINS_DATA, FOOD_MENU, COMPLAINT_CATEGORIES } from '../data/railway';
 import CustomStyles from './layout/CustomStyles';
 import RailwayBackground from './layout/RailwayBackground';
